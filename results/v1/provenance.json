@@ -1,0 +1,11 @@
+{
+  "status": "historical reported values, not locally reproduced",
+  "sources": [
+    "Complete Research Journey report",
+    "Claude project history export"
+  ],
+  "precision": "rounded as presented",
+  "version": "v1",
+  "external_paired_tests": "pending for v3",
+  "v1_source_matches_final_results": false
+}

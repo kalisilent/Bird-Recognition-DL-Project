@@ -1,0 +1,6 @@
+model,soundscape_roc_auc,focal_roc_auc
+APN,0.91,0.978
+A0,0.877,0.977
+B_confidence,0.879,0.977
+C_agreement,0.878,0.977
+D_updates,0.879,0.976
