@@ -1,0 +1,4 @@
+model,reference,focal_roc_auc_diff,ci95_low,ci95_high,ci_excludes_zero
+SE,V0,0.0030,+0.0014,+0.0047,yes
+BGS,V0,-0.0027,-0.0054,+0.0003,no
+SLOT,V0,-0.0159,-0.0199,-0.0120,yes

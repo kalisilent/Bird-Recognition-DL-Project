@@ -1,0 +1,7 @@
+model,focal_roc_auc
+APN,0.9815
+Perch,0.9795
+V0,0.9828
+SE,0.9858
+BGS,0.9802
+SLOT,0.9668

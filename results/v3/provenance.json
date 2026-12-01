@@ -1,0 +1,51 @@
+{
+  "status": "saved notebook outputs; not locally reproduced",
+  "sources": [
+    {
+      "version": "v3_prototypes_results",
+      "source_filename": "birdclef2026-focal-prototypes-8v3b.ipynb",
+      "archived_path": "notebooks/original/birdclef2026-focal-prototypes-8v3b.ipynb",
+      "sha256": "66471f2128b2b61e45297ad73c911599924d0ced6a6e4c40adc6d20811bc1c9f",
+      "evaluation_cell_index_zero_based": 20
+    },
+    {
+      "version": "v3_baselines_results",
+      "source_filename": "birdclef2026-focal-baselines-v3a.ipynb",
+      "archived_path": "notebooks/original/birdclef2026-focal-baselines-v3a.ipynb",
+      "sha256": "fae431671e8939785231f50a819d7a4695ba381ead05711e3686a0deb3c3b461",
+      "evaluation_cell_index_zero_based": 17
+    }
+  ],
+  "precision": "exactly as printed; paired differences are not recomputed from rounded scalar scores",
+  "prototype_run": {
+    "train_recordings": 31984,
+    "test_recordings": 3565,
+    "train_windows": 59249,
+    "test_windows": 14205,
+    "common_bird_mask_reported": 160,
+    "perch_coverage_verified": false,
+    "baseline_outputs_attached": false,
+    "bootstrap_resamples": 1000,
+    "slots_used_per_clip": {
+      "BGS": 1.15,
+      "SLOT": 6.0
+    },
+    "slot_usage_threshold": "share > 5% of patches"
+  },
+  "baseline_run": {
+    "train_recordings": 1162,
+    "test_recordings": 376,
+    "train_windows": 2147,
+    "test_windows": 1563,
+    "saved_split_id": "0bf03d0e1fad",
+    "common_birds": 160,
+    "bootstrap_resamples": 1000,
+    "caveat": "pilot=false was printed, but a smaller saved split was reused; observed counts determine scope"
+  },
+  "external_paired_tests": "not available: supplied baseline and prototype runs use different test sets",
+  "historical_secondary_sources": [
+    "previous_reported.csv",
+    "previous_provenance.json"
+  ],
+  "scope": "Main report remains ROC-AUC for V0, SE, BGS and SLOT; full historical metrics and ablations are retained in notebook output/table JSON and original notebooks."
+}

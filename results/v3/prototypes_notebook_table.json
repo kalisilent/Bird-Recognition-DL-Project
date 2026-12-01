@@ -1,0 +1,79 @@
+[
+  {
+    "model": "V0 APN prototypes, adapted",
+    "focal_roc_auc": "0.9828",
+    "ci95_low": "0.980",
+    "ci95_high": "0.986",
+    "remaining_printed_metrics": "0.8021  [0.786, 0.822]                  0.8243                   0.7567                0.9828             0.7973"
+  },
+  {
+    "model": "V3 APN prototypes, frozen",
+    "focal_roc_auc": "0.9809",
+    "ci95_low": "0.977",
+    "ci95_high": "0.984",
+    "remaining_printed_metrics": "0.7797  [0.765, 0.801]                  0.8156                   0.7092                0.9808             0.7764"
+  },
+  {
+    "model": "V4 + adapter",
+    "focal_roc_auc": "0.9849",
+    "ci95_low": "0.982",
+    "ci95_high": "0.987",
+    "remaining_printed_metrics": "0.8147  [0.800, 0.835]                  0.8409                   0.7559                0.9847             0.8114"
+  },
+  {
+    "model": "SE squeeze-excitation",
+    "focal_roc_auc": "0.9858",
+    "ci95_low": "0.983",
+    "ci95_high": "0.988",
+    "remaining_printed_metrics": "0.8046  [0.790, 0.825]                  0.8244                   0.7578                0.9856             0.8001"
+  },
+  {
+    "model": "KMS k-means prototypes, trained",
+    "focal_roc_auc": "0.9816",
+    "ci95_low": "0.978",
+    "ci95_high": "0.984",
+    "remaining_printed_metrics": "0.7526  [0.737, 0.774]                  0.7727                   0.7118                0.9816             0.7483"
+  },
+  {
+    "model": "KMU k-means prototypes, not trained",
+    "focal_roc_auc": "0.9311",
+    "ci95_low": "0.925",
+    "ci95_high": "0.937",
+    "remaining_printed_metrics": "0.4653  [0.450, 0.484]                  0.4798                   0.4820                0.9295             0.4630"
+  },
+  {
+    "model": "BGK V4 + k-means background (competing)",
+    "focal_roc_auc": "0.9842",
+    "ci95_low": "0.982",
+    "ci95_high": "0.986",
+    "remaining_printed_metrics": "0.8418  [0.826, 0.858]                  0.8599                   0.7779                0.9840             0.8391"
+  },
+  {
+    "model": "BGS V4 + slot-attention background",
+    "focal_roc_auc": "0.9802",
+    "ci95_low": "0.977",
+    "ci95_high": "0.983",
+    "remaining_printed_metrics": "0.8294  [0.815, 0.850]                  0.8563                   0.7765                0.9798             0.8269"
+  },
+  {
+    "model": "SLOT slot attention + matching loss",
+    "focal_roc_auc": "0.9668",
+    "ci95_low": "0.962",
+    "ci95_high": "0.971",
+    "remaining_printed_metrics": "0.8095  [0.793, 0.833]                  0.8449                   0.7610                0.9666             0.8089"
+  },
+  {
+    "model": "DIST V4 + distillation from APN",
+    "focal_roc_auc": "0.9842",
+    "ci95_low": "0.981",
+    "ci95_high": "0.987",
+    "remaining_printed_metrics": "0.8057  [0.791, 0.825]                  0.8322                   0.7460                0.9842             0.8029"
+  },
+  {
+    "model": "BEST V4 + slot background + distillation",
+    "focal_roc_auc": "0.9845",
+    "ci95_low": "0.981",
+    "ci95_high": "0.987",
+    "remaining_printed_metrics": "0.8432  [0.827, 0.860]                  0.8656                   0.7870                0.9844             0.8399"
+  }
+]
