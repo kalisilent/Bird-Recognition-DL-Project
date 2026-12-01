@@ -1,0 +1,10 @@
+{
+  "pilot": false,
+  "workers": 0,
+  "variants": [
+    "V0",
+    "SE",
+    "BGS",
+    "SLOT"
+  ]
+}
