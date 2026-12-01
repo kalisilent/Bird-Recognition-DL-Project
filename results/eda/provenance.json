@@ -1,0 +1,68 @@
+{
+  "status": "historical saved EDA report; not locally recomputed from audio",
+  "source_filename": "BirdCLEF_2026_Dataset_and44_EDA_Step_by_Step.pdf",
+  "sha256": "3921eda4c07a666e5021567f4d91f9191014f498a8953d3d419d8c3e098653b6",
+  "report_revision": "2026-11-14",
+  "pages": 28,
+  "upstream_archive_named_in_report": "birdclef_eda_results_20261108_072743_475025.zip",
+  "upstream_archive_available_for_this_import": false,
+  "method": "pypdf text and embedded-image extraction; manual transcription of summary values with page references",
+  "species_table": "234 rows parsed from pages 21-28; focal_any_files is derived as main + other",
+  "units": "Focal support counts recordings; environmental support counts distinct labeled five-second clips; codes remain strings.",
+  "precision": "Rounded as printed; no estimates digitized from chart axes",
+  "figures": [
+    {
+      "path": "figures/page_08_figure_1.png",
+      "source_page": 8
+    },
+    {
+      "path": "figures/page_09_figure_1.png",
+      "source_page": 9
+    },
+    {
+      "path": "figures/page_10_figure_1.png",
+      "source_page": 10
+    },
+    {
+      "path": "figures/page_11_figure_1.png",
+      "source_page": 11
+    },
+    {
+      "path": "figures/page_12_figure_1.png",
+      "source_page": 12
+    },
+    {
+      "path": "figures/page_13_figure_1.png",
+      "source_page": 13
+    },
+    {
+      "path": "figures/page_14_figure_1.png",
+      "source_page": 14
+    },
+    {
+      "path": "figures/page_15_figure_1.png",
+      "source_page": 15
+    },
+    {
+      "path": "figures/page_16_figure_1.png",
+      "source_page": 16
+    },
+    {
+      "path": "figures/page_17_figure_1.png",
+      "source_page": 17
+    },
+    {
+      "path": "figures/page_17_figure_2.png",
+      "source_page": 17
+    },
+    {
+      "path": "figures/page_18_figure_1.png",
+      "source_page": 18
+    },
+    {
+      "path": "figures/page_18_figure_2.png",
+      "source_page": 18
+    }
+  ],
+  "validation": "234 unique codes; taxon totals, 35,549 main files, 7,383 additional mentions and 206/75/47 category coverage verified against report"
+}
