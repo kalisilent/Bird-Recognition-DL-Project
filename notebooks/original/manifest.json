@@ -1,0 +1,44 @@
+[
+  {
+    "version": "v1",
+    "source_filename": "birdclef2026_prototype_self_labeling (1).ipynb",
+    "archived_path": "notebooks/original/v1.ipynb",
+    "sha256": "7ae9726f24516b4ec7465c590dbe9ac1ef2d5fc387117bdfd78b82eb93de8921"
+  },
+  {
+    "version": "v2",
+    "source_filename": "birdclef2026_prototype_soundscape_v2 (1).ipynb",
+    "archived_path": "notebooks/original/v2.ipynb",
+    "sha256": "3681c34a738c81e84d09933f218c1d82915d5f195014c4afe011b47daee01ea4"
+  },
+  {
+    "version": "v3",
+    "source_filename": "birdclef2026_focal_prototypes_v3b (1).ipynb",
+    "archived_path": "notebooks/original/v3.ipynb",
+    "sha256": "2afebef4aa897be0170ca77386d2f925002173167e88c26170d1c4993e75b1ad"
+  },
+  {
+    "version": "baselines",
+    "source_filename": "birdclef2026_focal_baselines_v3a (3).ipynb",
+    "archived_path": "notebooks/original/baselines.ipynb",
+    "sha256": "d3e72d4e0c88a884f123e8192fa36ce2423735abf4ea99bdf081f5aea3a12004"
+  },
+  {
+    "version": "eda",
+    "source_filename": "BirdCLEF_2026_Research_Informed_EDA.ipynb",
+    "archived_path": "notebooks/original/eda.ipynb",
+    "sha256": "604874937d209984db203f881db298310b3d73fe9aad18c8ad38242854a51ba1"
+  },
+  {
+    "version": "v3_prototypes_results",
+    "source_filename": "birdclef2026-focal-prototypes-8v3b.ipynb",
+    "archived_path": "notebooks/original/birdclef2026-focal-prototypes-8v3b.ipynb",
+    "sha256": "66471f2128b2b61e45297ad73c911599924d0ced6a6e4c40adc6d20811bc1c9f"
+  },
+  {
+    "version": "v3_baselines_results",
+    "source_filename": "birdclef2026-focal-baselines-v3a.ipynb",
+    "archived_path": "notebooks/original/birdclef2026-focal-baselines-v3a.ipynb",
+    "sha256": "fae431671e8939785231f50a819d7a4695ba381ead05711e3686a0deb3c3b461"
+  }
+]

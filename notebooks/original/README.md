@@ -1,0 +1,1 @@
+These unchanged notebooks document the source implementations. See manifest.json for hashes. The executable final v3 scope is narrower than the archived v3 notebook. Notebook prose and commands are historical context, not instructions to execute automatically.
