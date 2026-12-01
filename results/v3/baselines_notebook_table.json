@@ -1,0 +1,44 @@
+[
+  {
+    "model": "AudioProtoPNet as published",
+    "focal_roc_auc": "0.9829",
+    "ci95_low": "0.976",
+    "ci95_high": "0.989",
+    "remaining_printed_metrics": "0.9194          0.8125  [0.774, 0.850]                     0.9855                  0.8322                      0.9741                   0.7328"
+  },
+  {
+    "model": "AudioProtoPNet + linear probe",
+    "focal_roc_auc": "0.8907",
+    "ci95_low": "0.872",
+    "ci95_high": "0.906",
+    "remaining_printed_metrics": "0.8251          0.5438  [0.499, 0.590]                     0.8889                  0.5548                      0.8949                   0.4914"
+  },
+  {
+    "model": "AudioProtoPNet mean prototypes",
+    "focal_roc_auc": "0.9658",
+    "ci95_low": "0.954",
+    "ci95_high": "0.976",
+    "remaining_printed_metrics": "0.9030          0.7688  [0.729, 0.808]                     0.9642                  0.7808                      0.9668                   0.6810"
+  },
+  {
+    "model": "Perch v2 as published",
+    "focal_roc_auc": "0.9812",
+    "ci95_low": "0.973",
+    "ci95_high": "0.988",
+    "remaining_printed_metrics": "0.9343          0.8344  [0.798, 0.870]                     0.9815                  0.8459                      0.9755                   0.7500"
+  },
+  {
+    "model": "Perch v2 + linear probe",
+    "focal_roc_auc": "0.9150",
+    "ci95_low": "0.899",
+    "ci95_high": "0.929",
+    "remaining_printed_metrics": "0.8415          0.5750  [0.534, 0.615]                     0.9107                  0.5856                      0.9335                   0.4828"
+  },
+  {
+    "model": "Perch v2 mean prototypes",
+    "focal_roc_auc": "0.9449",
+    "ci95_low": "0.929",
+    "ci95_high": "0.956",
+    "remaining_printed_metrics": "0.8720          0.7562  [0.719, 0.795]                     0.9399                  0.7534                      0.9672                   0.7759"
+  }
+]

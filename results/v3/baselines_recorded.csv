@@ -1,0 +1,7 @@
+model,focal_roc_auc,ci95_low,ci95_high
+AudioProtoPNet as published,0.9829,0.976,0.989
+AudioProtoPNet + linear probe,0.8907,0.872,0.906
+AudioProtoPNet mean prototypes,0.9658,0.954,0.976
+Perch v2 as published,0.9812,0.973,0.988
+Perch v2 + linear probe,0.9150,0.899,0.929
+Perch v2 mean prototypes,0.9449,0.929,0.956
